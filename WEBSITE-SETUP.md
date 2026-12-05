@@ -1,6 +1,6 @@
 # MartinShots3 + FormulaFred websites
 
-This repository currently stages the two homepages while the GitHub Pages repositories are being organised.
+This repository currently stages both homepages while the permanent GitHub Pages repositories are being organised. The intended live layout uses one user site and one project site, not two separate DNS subdomains.
 
 ## Planned layout
 
