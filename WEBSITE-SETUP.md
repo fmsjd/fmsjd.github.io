@@ -16,6 +16,7 @@ This repository currently stages both homepages while the permanent GitHub Pages
 3. Create a separate public repository named `formulafred`.
 4. Copy the contents of this repository's `formulafred/` folder into the root of that new repository. Do not copy the outer `formulafred` folder itself.
 5. Enable Pages in the new repository from the `main` branch and root folder.
+6. Once the new FormulaFred repository is working, remove the temporary `formulafred/` folder from the main `martinshots.github.io` repository. This avoids keeping two copies of the same `/formulafred/` URL in the user-site source.
 
 The pages reference the banner and profile assets from the main site at `https://martinshots.github.io/`, so those images should remain in the root of the renamed `martinshots.github.io` repository.
 
